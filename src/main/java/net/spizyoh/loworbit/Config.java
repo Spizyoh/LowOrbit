@@ -1,4 +1,4 @@
-package com.example.examplemod;
+package net.spizyoh.loworbit;
 
 import java.util.List;
 import java.util.Set;
